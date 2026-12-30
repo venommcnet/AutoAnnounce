@@ -1,5 +1,0 @@
-net/venommc/announce/Announce.class
-net/venommc/announce/tasks/AnnounceTask.class
-net/venommc/announce/commands/CommandReload.class
-net/venommc/announce/utils/ComponentUtils.class
-net/venommc/announce/utils/Configuration.class
