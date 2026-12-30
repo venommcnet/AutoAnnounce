@@ -1,0 +1,8 @@
+name: AutoAnnounce
+version: 1.0
+author: MasterDash5
+api-version: 26.3
+main: net.venommc.announce.Announce
+
+commands:
+  autoannouncereload:
