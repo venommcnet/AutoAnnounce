@@ -12,12 +12,16 @@ public class Announce extends JavaPlugin {
     private static Announce instance;
     private static BukkitTask task;
 
-    public static Announce getInstance() { return instance; }
+    public static Announce getInstance() {
+        return instance;
+    }
+
+    public Announce() {
+        instance = this;
+    }
 
     @Override
     public void onEnable() {
-        instance = this;
-
         Configuration.load();
         createTask();
 
@@ -27,9 +31,13 @@ public class Announce extends JavaPlugin {
     public static void createTask() {
         int interval = Configuration.getConfig().getInt("interval") * 20;
 
-        task = Bukkit.getScheduler().runTaskTimerAsynchronously(instance, new AnnounceTask(), interval, interval);
+        task = Bukkit.getScheduler().runTaskTimerAsynchronously(instance, new AnnounceTask(
+                Configuration.getConfig().getStringList("announcements").toArray(String[]::new)
+        ), interval, interval);
     }
 
-    public static void cancelTask() { task.cancel(); }
+    public static void cancelTask() {
+        task.cancel();
+    }
 
 }

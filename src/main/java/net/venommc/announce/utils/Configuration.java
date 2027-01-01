@@ -14,6 +14,8 @@ public class Configuration {
         config = announce.getConfig();
     }
 
-    public static FileConfiguration getConfig() { return config; }
+    public static FileConfiguration getConfig() {
+        return config;
+    }
 
 }
