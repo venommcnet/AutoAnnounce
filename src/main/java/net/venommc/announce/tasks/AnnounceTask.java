@@ -4,9 +4,7 @@ import net.kyori.adventure.text.Component;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import net.venommc.announce.utils.ComponentUtils;
-import net.venommc.announce.utils.Configuration;
 
-import java.util.List;
 import java.util.Random;
 
 public class AnnounceTask implements Runnable {
